@@ -1,6 +1,30 @@
 {
   "name": "nexora-academy",
   "version": "0.1.0",
+  "author": "Eslam Raafat <https://new-portfolio-ashy-xi.vercel.app>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eslamraafat1/Courses-N.git"
+  },
+  "homepage": "https://courses-n.vercel.app",
+  "bugs": {
+    "url": "https://github.com/Eslamraafat1/Courses-N/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "threejs",
+    "react-three-fiber",
+    "gsap",
+    "framer-motion",
+    "zod",
+    "tailwindcss",
+    "typescript",
+    "smooth-scroll",
+    "arabic",
+    "rtl",
+    "portfolio"
+  ],
   "private": true,
   "description": "NEXORA Academy — bilingual (EN/AR, RTL) e-learning platform demo built with Next.js 16, React 19 and Tailwind CSS 4.",
   "license": "MIT",
