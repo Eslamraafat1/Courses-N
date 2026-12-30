@@ -1,5 +1,6 @@
 "use client";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 /** Giant footer wordmark: letters rise one by one as the footer scrolls into view. Decorative (aria-hidden). */
 export function FooterWordmark({ text = "Nexora" }: { text?: string }) {

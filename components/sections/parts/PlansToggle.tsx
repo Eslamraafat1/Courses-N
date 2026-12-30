@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { animate, motion, useReducedMotion } from "framer-motion";
+import { animate, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Check, Info } from "lucide-react";
 import { Reveal, SplitText, Stagger, StaggerItem } from "@/components/animations/Motion";
 import { TiltCard } from "@/components/animations/Fx";

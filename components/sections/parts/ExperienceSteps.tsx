@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState, type ReactNode } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Award, Check, FileText, Play, Search, StickyNote } from "lucide-react";
 import { Counter, Reveal, SplitText } from "@/components/animations/Motion";
 import { Button } from "@/components/ui/Button";

@@ -1,7 +1,8 @@
 "use client";
 import { useEffect, useRef, type ComponentPropsWithoutRef, type ElementType, type ReactNode } from "react";
 import Image from "next/image";
-import { animate, motion, useInView, useReducedMotion } from "framer-motion";
+import { animate, motion, useInView } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useGsap } from "@/hooks/useGsap";
 import { useI18n } from "@/components/providers/I18nProvider";
 import { cn } from "@/lib/utils";

@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowRight, FlaskConical, Play } from "lucide-react";
 import { useI18n } from "@/components/providers/I18nProvider";
 import { Link } from "@/components/ui/Link";

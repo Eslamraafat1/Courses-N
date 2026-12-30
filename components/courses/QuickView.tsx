@@ -2,7 +2,8 @@
 import { useEffect, useRef, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Clock, Layers, Play, X } from "lucide-react";
 import type { CourseSummary } from "@/types";
 import { Button } from "@/components/ui/Button";

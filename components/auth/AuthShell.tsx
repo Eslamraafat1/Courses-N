@@ -1,6 +1,7 @@
 "use client";
 import { forwardRef, useId, useState, type InputHTMLAttributes, type ReactNode } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowRight, Eye, EyeOff, Info, Play, Sparkles } from "lucide-react";
 import { useI18n } from "@/components/providers/I18nProvider";
 import { Link } from "@/components/ui/Link";

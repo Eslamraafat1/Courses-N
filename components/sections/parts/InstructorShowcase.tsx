@@ -1,7 +1,8 @@
 "use client";
 import { useRef, useState, type KeyboardEvent } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowUpRight, Star } from "lucide-react";
 import { Reveal, SplitText } from "@/components/animations/Motion";
 import { Parallax, ScrollMarquee, TiltCard } from "@/components/animations/Fx";

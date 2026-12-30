@@ -1,6 +1,7 @@
 "use client";
 import { useRef, type CSSProperties, type ReactNode } from "react";
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
+import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useGsap } from "@/hooks/useGsap";
 import { cn } from "@/lib/utils";
 

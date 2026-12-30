@@ -1,5 +1,6 @@
 "use client";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useI18n } from "@/components/providers/I18nProvider";
 import type { TKey } from "@/lib/i18n";
 

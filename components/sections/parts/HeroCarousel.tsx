@@ -1,7 +1,8 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion, useInView, useMotionValue, useReducedMotion, useSpring, useTransform } from "framer-motion";
+import { AnimatePresence, motion, useInView, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowRight, ChevronLeft, ChevronRight, Clock, Layers, Pause, Play, Star } from "lucide-react";
 import type { CourseSummary } from "@/types";
 import { useI18n } from "@/components/providers/I18nProvider";

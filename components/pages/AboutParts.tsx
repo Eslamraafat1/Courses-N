@@ -1,6 +1,7 @@
 "use client";
 import { useRef, type ReactNode } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowDown } from "lucide-react";
 import { useGsap } from "@/hooks/useGsap";
 import { FloatingShapes, ScrollMarquee, ScrubText, TiltCard } from "@/components/animations/Fx";

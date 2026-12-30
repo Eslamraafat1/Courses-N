@@ -1,6 +1,7 @@
 "use client";
 import { useState, type ReactNode } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Check, Copy, Mail, Send } from "lucide-react";
 import { TiltCard } from "@/components/animations/Fx";
 import { Stagger, StaggerItem } from "@/components/animations/Motion";

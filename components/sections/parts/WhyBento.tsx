@@ -1,6 +1,7 @@
 "use client";
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Award, ChevronRight, Flame, Gauge, Languages, PlayCircle, SunMoon, Check, Pause, Play, StickyNote } from "lucide-react";
 import { useGsap } from "@/hooks/useGsap";
 import { useI18n } from "@/components/providers/I18nProvider";

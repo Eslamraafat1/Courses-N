@@ -1,7 +1,8 @@
 "use client";
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { LayoutGroup, motion, useReducedMotion } from "framer-motion";
+import { LayoutGroup, motion } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { Quote, Search } from "lucide-react";
 import type { Testimonial } from "@/types";
 import { useI18n } from "@/components/providers/I18nProvider";

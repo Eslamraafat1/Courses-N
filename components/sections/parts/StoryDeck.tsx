@@ -1,7 +1,8 @@
 "use client";
 import { useState, type KeyboardEvent } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useTransform, type PanInfo } from "framer-motion";
+import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from "framer-motion";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { Reveal, SplitText } from "@/components/animations/Motion";
 import { Parallax } from "@/components/animations/Fx";
